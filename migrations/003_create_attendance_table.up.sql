@@ -1,0 +1,9 @@
+CREATE TABLE attendance (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    employee_id VARCHAR(50) REFERENCES employee(employee_id) ON DELETE CASCADE,
+    attendance_id VARCHAR(100) UNIQUE NOT NULL,
+    clock_in TIMESTAMP,
+    clock_out TIMESTAMP,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
